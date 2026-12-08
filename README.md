@@ -17,6 +17,11 @@ I'm continuously improving my analytical skills through practical projects invol
 - **Power BI:** Data Visualization, DAX, Power Query and Interactive Dashboards
 - **SQL:** Basic SQL, Joins, Filtering, Aggregations and Data Analysis
 
+- ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
 ### 📊 Areas of Interest
 
 - Business Intelligence

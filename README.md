@@ -41,5 +41,11 @@ Explore my repositories for practical data analytics projects, business insights
 - **Email:** [raphaelmiracle387@gmail.com](mailto:raphaelmiracle387@gmail.com)
 
 ---
+---
 
+### 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Raphael-387&show_icons=true&theme=default&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Raphael-387&layout=compact&theme=default&hide_border=true)
 *Always learning, building and improving through data.*

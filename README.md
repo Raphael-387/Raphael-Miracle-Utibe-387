@@ -1,8 +1,7 @@
 ![Raphael Miracle Utibe - Data Analyst](./profile-banner.png.png)
 
-# RAPHAEL MIRACLE UTIBE
 
-### Aspiring Data Analyst | Excel | Power BI | SQL
+###Data Analyst | Excel | Power BI | SQL
 
 Turning data into meaningful business insights.
 

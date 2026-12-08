@@ -32,28 +32,32 @@ I'm continuously improving my analytical skills through practical projects invol
 - Business Performance Analysis
 
 ### 📁 Featured Projects
+### 📁 Featured Projects
 
 Here are some of my practical data analytics projects:
 
 **1. [E-commerce Sales Analysis (SQL + MySQL)](https://github.com/Raphael-387/-E-Commerce-Sales-Analysis-Using-SQL-MySQL-)**
 
-Analyzed e-commerce sales data using SQL, focusing on sales performance, customer insights and product analysis.
+Analyzed e-commerce sales data using SQL and MySQL, focusing on sales performance, customer insights and product analysis.
 
-**2. [Supply Chain Logistics Performance Analysis (Excel + Power BI)](https://github.com/Raphael-387/-Supply-Chain-Logistics-Performance-Analysis)**
+**2. [Supply Chain Logistics Performance Analysis (Excel)](https://github.com/Raphael-387/-Supply-Chain-Logistics-Performance-Analysis)**
 
-Analyzed shipment performance, delivery trends and logistics KPIs to generate operational insights.
+Used Microsoft Excel to analyze shipment performance, delivery trends and logistics KPIs to generate operational insights.
 
-**3. [Microfinance Loan Analysis (Excel + Power BI)](https://github.com/Raphael-387/-Micro---Finance-Loan-Project-Analysis)**
+**3. [Microfinance Loan Analysis (Power BI)](https://github.com/Raphael-387/-Micro---Finance-Loan-Project-Analysis)**
 
-Evaluated loan repayment performance, default rates and collection efficiency.
+Built an interactive Power BI dashboard to evaluate loan repayment performance, default rates and collection efficiency.
 
-**4. [Adidas U.S. Sales Analysis (Power BI)](https://github.com/Raphael-387/-ADDIDAS-U.S-SALES-ANALYSIS-PERFORMANCE)**
+**4. [Adidas U.S. Sales Analysis (Excel)](https://github.com/Raphael-387/-ADDIDAS-U.S-SALES-ANALYSIS-PERFORMANCE)**
 
-Analyzed sales, profitability, product performance and regional trends.
+Used Microsoft Excel to analyze sales, profitability, product performance and regional trends.
 
-**5. [Bike Store Customer Analysis](https://github.com/Raphael-387/-BIKE-STORE-CUSTOMER-ANALYSIS)**
+**5. [Bike Store Customer Analysis (Excel)](https://github.com/Raphael-387/-BIKE-STORE-CUSTOMER-ANALYSIS)**
 
-Explored customer and retail performance to identify useful business insights.
+Used Microsoft Excel to analyze customer and retail performance and identify useful business insights.
+
+
+
 
 
 ### 🤝 Connect With Me

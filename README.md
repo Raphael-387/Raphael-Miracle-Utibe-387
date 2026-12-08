@@ -32,8 +32,6 @@ I'm continuously improving my analytical skills through practical projects invol
 
 ### 📁 Featured Projects
 
-### 📁 Featured Projects
-
 Here are some of my practical data analytics projects:
 
 **1. [E-commerce Sales Analysis (SQL + MySQL)](https://github.com/Raphael-387/-E-Commerce-Sales-Analysis-Using-SQL-MySQL-)**
@@ -66,9 +64,6 @@ Explored customer and retail performance to identify useful business insights.
 ---
 ---
 
-### 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Raphael-387&show_icons=true&theme=default&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Raphael-387&layout=compact&theme=default&hide_border=true)
 *Always learning, building and improving through data.*

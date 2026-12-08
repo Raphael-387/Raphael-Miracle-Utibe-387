@@ -32,7 +32,30 @@ I'm continuously improving my analytical skills through practical projects invol
 
 ### 📁 Featured Projects
 
-Explore my repositories for practical data analytics projects, business insights and interactive dashboards.
+### 📁 Featured Projects
+
+Here are some of my practical data analytics projects:
+
+**1. [E-commerce Sales Analysis (SQL + MySQL)](https://github.com/Raphael-387/-E-Commerce-Sales-Analysis-Using-SQL-MySQL-)**
+
+Analyzed e-commerce sales data using SQL, focusing on sales performance, customer insights and product analysis.
+
+**2. [Supply Chain Logistics Performance Analysis (Excel + Power BI)](https://github.com/Raphael-387/-Supply-Chain-Logistics-Performance-Analysis)**
+
+Analyzed shipment performance, delivery trends and logistics KPIs to generate operational insights.
+
+**3. [Microfinance Loan Analysis (Excel + Power BI)](https://github.com/Raphael-387/-Micro---Finance-Loan-Project-Analysis)**
+
+Evaluated loan repayment performance, default rates and collection efficiency.
+
+**4. [Adidas U.S. Sales Analysis (Power BI)](https://github.com/Raphael-387/-ADDIDAS-U.S-SALES-ANALYSIS-PERFORMANCE)**
+
+Analyzed sales, profitability, product performance and regional trends.
+
+**5. [Bike Store Customer Analysis](https://github.com/Raphael-387/-BIKE-STORE-CUSTOMER-ANALYSIS)**
+
+Explored customer and retail performance to identify useful business insights.
+
 
 ### 🤝 Connect With Me
 

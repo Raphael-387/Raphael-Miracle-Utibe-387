@@ -1,4 +1,4 @@
-# Raphael-Miracle-Utibe-387
+# Raphael Miracle Utibe 387
 # Hi, I'm Raphael Miracle Utibe 👋
 
 ### Aspiring Data Analyst | Excel | Power BI | SQL

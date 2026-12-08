@@ -1,5 +1,4 @@
 
-<div align="center">
 
 # RAPHAEL MIRACLE UTIBE
 
@@ -7,12 +6,7 @@
 
 Turning data into meaningful business insights.
 
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 
-</div>
 
 ---
 
@@ -71,8 +65,8 @@ Analyzed customer and retail performance to identify useful business insights us
 
 ---
 
-<div align="center">
+
 
 *Always learning, building and improving through data.*
 
-</div>
+

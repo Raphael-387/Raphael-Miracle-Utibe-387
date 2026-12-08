@@ -1,3 +1,4 @@
+![Raphael Miracle Utibe - Data Analyst](./profile-banner.png.png)
 # Raphael Miracle Utibe 387
 # Hi, I'm Raphael Miracle Utibe 👋
 
